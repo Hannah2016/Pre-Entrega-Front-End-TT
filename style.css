@@ -1,0 +1,280 @@
+:root {
+    --bg-a: rgba(174, 125, 253, 0.844);
+    --hl-text: rgb(249, 181, 35);
+    --bg-color: rgba(169, 247, 220, 0.771);
+    --border-r: 0.5rem;
+
+
+    --thistle: #d3c0d2ff;
+    --header: rgb(99, 217, 168);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Finlandica Headline", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+.contenedor-cta {
+    padding: 1.5rem 0;
+}
+
+.cta-a {
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background-color: var(--header);
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-r);
+}
+
+h1 {
+    font-size: 2.8rem;
+    color: var(--hl-text);
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+h3 {
+    font-size: 2.2rem;
+}
+
+.contenedor-header {
+    display: flex;
+    justify-content: center;
+    padding: 0.25;
+    width: 100vw; 
+    height: 70px;
+    z-index: 100;
+    background-color: var(--header);
+    position: fixed;
+}
+
+.logo-principal {
+    max-width: 70px;
+    height: 100%;
+    width: 100%;
+}
+
+.menu-header {
+    max-width: 70px;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    right: 40px;
+    top: 8px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.img-menu-header {
+    height: 50px;
+    background-color: var(--bg-color);
+    border-radius: var(--border-r);
+}
+
+/* Seccion de Hero */
+
+.hero-section {
+    padding-top: 70px;
+    height: 90vh;
+    background-image: url(/img/Hero2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    background-color: #0000006d;
+    background-blend-mode: multiply;
+}
+
+.contenedor-hero-section {
+    max-width: 600px;
+    color: white;
+    padding: 15%;
+    font-weight: bold;
+}
+
+/* Seccion de Marcas */
+
+.section {
+    margin: 5rem 0;
+}
+
+.section h2 {
+    padding: 2rem 0;
+}
+
+.contenedor-logos-section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-marca {
+    width: 125px;
+    height: 125px;
+    padding: 1rem 2rem;
+    border-radius: 50%;
+}
+
+/* Seccion de Productos  */
+
+.titulo-productos-section {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 1rem;
+    color: var(--hl-text);
+}
+
+.contenedor-productos-section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+.item-productos-section {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.item-productos-section p {
+    font-weight: bold;
+    color: black;
+}
+
+.item-productos-section img {
+    width: 300px;
+    height: 225px;
+    margin-bottom: 10px;
+}
+
+/* Seccion de doble columna */
+
+.contenedor-doble-columna {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.contenedor-img-doble {
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+}
+
+.contenedor-titulo-section{
+    padding: 0 30px;
+}
+
+.contenedor-img-doble img {
+    max-width: 50vw;
+}
+
+.contenedor-texto-doble h3 {
+    padding: 2rem 0;
+}
+
+.nutrivida {
+    color: var(--hl-text);
+}
+
+.contenedor-texto-doble p {
+    padding-bottom: 1rem;
+}
+
+/* Seccion de Formulario */
+
+section.doble-section.formulario {
+    padding: 3rem 0;
+}
+
+.contenedor-titulo-section.formulario {
+    display: flex;
+    justify-content: center;
+    color: var(--hl-text);
+}
+
+.formulario input, .formulario textarea {
+    display: flex;
+    width: 100%;
+    line-height: 1.25rem;
+    border: 2px solid var(--header);
+    border-radius: var(--border-r);
+}
+
+.formulario textarea {
+    min-height: 200px;
+}
+
+.formulario-img {
+    width: 50vw;
+}
+
+.boton {
+    display: flex;
+    justify-content: center;
+    width: 70px;
+    height: 25px;
+}
+
+.boton-formulario {
+    background-color: var(--bg-color);
+    color: var(--hl-text);
+    border: 3.5px solid var(--header);
+    border-radius: var(--border-r);
+    width: 100%;
+    font-weight: bold;
+}
+
+.boton-formulario:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* Seccion de Footer  */
+
+.footer-section {
+    margin: 0 auto;
+    max-width: 1200px;
+    background-color: var(--header);
+}
+
+.contenedor-logos-redes ul {
+    display: flex;
+    justify-content: center;   
+}
+
+.logo-redes {
+    max-width: 75px;
+    width: 100%;
+    height: 75px;
+    padding: 1rem 3rem;
+    border-radius: 50%;
+}
+
+.copyright-footer {
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
